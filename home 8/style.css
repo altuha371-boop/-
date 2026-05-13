@@ -1,0 +1,60 @@
+.custom-list {
+  list-style: none;
+  padding: 0;
+}
+
+.custom-list li {
+  position: relative;
+  padding-left: 30px;
+  margin-bottom: 10px;
+  color: #555;
+}
+
+.custom-list li::before {
+  content: '✔️';
+  position: absolute;
+  left: 0;
+  color: #66cdaa; 
+}
+
+.custom-list li.active {
+  color: #ff4d4d;
+  font-weight: bold;
+}
+
+.custom-list li.active::before {
+  color: #ff4d4d;
+}
+
+.btn {
+  background-color: #66cdaa;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover, .btn.hover {
+  background-color: #2f4f4f;
+}
+
+.btn:active, .btn.active {
+  background-color: #808080;
+}
+
+
+.styled-text {
+  color: #ff4d4d;
+}
+
+.styled-text::first-letter {
+  font-size: 200%;
+  font-weight: bold;
+}
+
+.simple-text::first-letter {
+  color: #ff4d4d;
+  font-size: 1.5em;
+}
